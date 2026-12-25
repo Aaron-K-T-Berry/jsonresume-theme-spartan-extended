@@ -26,6 +26,11 @@
 		"handlebars": "^4.7.7",
 		"moment": "^2.29.1"
 	},
+	"overrides": {
+		"localtunnel": {
+			"axios": "^0.36.0"
+		}
+	},
 	"devDependencies": {
 		"@semantic-release/git": "^10.0.1",
 		"@semantic-release/npm": "^13.1.5",
