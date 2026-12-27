@@ -31,6 +31,14 @@ resume export --theme spartan-extended resume.pdf
 
 Check out the [examples](#Examples) below.
 
+## Releasing
+
+Merging to `master` runs `.github/workflows/publish.yml`, which uses [semantic-release](https://github.com/semantic-release/semantic-release) to publish to npm.
+
+- Only `fix:`, `feat:` and breaking-change commits publish a new version.
+- npm authentication is [trusted publishing](https://docs.npmjs.com/trusted-publishers), tied to this repository and the `publish.yml` filename. There is no npm token.
+- The version is recorded in git tags and on npm. `version` in `package.json` is not updated in the repository.
+
 ## Changes to original
 
 - Contact details
