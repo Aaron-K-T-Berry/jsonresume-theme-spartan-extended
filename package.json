@@ -5,7 +5,7 @@
 	"author": "Aaron Berry <aaron.abm@gmail.com>",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Aaron-K-T-Berry/jsonresume-theme-spartan.git"
+		"url": "https://github.com/Aaron-K-T-Berry/jsonresume-theme-spartan-extended.git"
 	},
   "license": "MIT",
   "engines": {
@@ -32,7 +32,6 @@
 		}
 	},
 	"devDependencies": {
-		"@semantic-release/git": "^10.0.1",
 		"@semantic-release/npm": "^13.1.5",
 		"commitizen": "^4.2.4",
 		"cz-conventional-changelog": "^3.3.0",
